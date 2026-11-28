@@ -1,0 +1,120 @@
+{
+ "sigma_along_m": 500.0,
+ "site": "Cairo",
+ "constellation": "iridium",
+ "seed": 7,
+ "hours_run": 24,
+ "complete": true,
+ "rows": [
+  {
+   "N": 1,
+   "mode": "noise_only",
+   "n_cases": 48,
+   "median_rms_h_m": 42.990514107226105,
+   "p90": 7215.142400828214,
+   "pooled_rms_h_m": 7952.293970557819,
+   "pooled_rms_east_m": 7358.33496216114,
+   "pooled_rms_north_m": 3015.607066381039,
+   "rule_of_thumb_m": null
+  },
+  {
+   "N": 1,
+   "mode": "orbit_error",
+   "n_cases": 48,
+   "median_rms_h_m": 447.0619124179663,
+   "p90": 7462.397295547151,
+   "pooled_rms_h_m": 23366.349185926836,
+   "pooled_rms_east_m": 23098.635377839008,
+   "pooled_rms_north_m": 3526.9417290774945,
+   "rule_of_thumb_m": 707.1067811865476
+  },
+  {
+   "N": 2,
+   "mode": "noise_only",
+   "n_cases": 48,
+   "median_rms_h_m": 28.508786325636283,
+   "p90": 133.23599629725035,
+   "pooled_rms_h_m": 296.42863006138964,
+   "pooled_rms_east_m": 265.50653166127853,
+   "pooled_rms_north_m": 131.81886953418586,
+   "rule_of_thumb_m": null
+  },
+  {
+   "N": 2,
+   "mode": "orbit_error",
+   "n_cases": 48,
+   "median_rms_h_m": 413.88411258205076,
+   "p90": 702.7684926610771,
+   "pooled_rms_h_m": 529.480272478897,
+   "pooled_rms_east_m": 346.50747161665123,
+   "pooled_rms_north_m": 400.3522587149504,
+   "rule_of_thumb_m": 500.0
+  },
+  {
+   "N": 3,
+   "mode": "noise_only",
+   "n_cases": 42,
+   "median_rms_h_m": 23.4757148693353,
+   "p90": 74.64059923545106,
+   "pooled_rms_h_m": 44.37393268475455,
+   "pooled_rms_east_m": 39.62067320201789,
+   "pooled_rms_north_m": 19.981195082627814,
+   "rule_of_thumb_m": null
+  },
+  {
+   "N": 3,
+   "mode": "orbit_error",
+   "n_cases": 42,
+   "median_rms_h_m": 330.60742305514657,
+   "p90": 437.73214372246485,
+   "pooled_rms_h_m": 425.905480280895,
+   "pooled_rms_east_m": 271.9666058926634,
+   "pooled_rms_north_m": 327.7646158640749,
+   "rule_of_thumb_m": 408.24829046386304
+  },
+  {
+   "N": 4,
+   "mode": "noise_only",
+   "n_cases": 36,
+   "median_rms_h_m": 19.724775205179654,
+   "p90": 34.077253977853104,
+   "pooled_rms_h_m": 25.64066930229484,
+   "pooled_rms_east_m": 22.192902898093653,
+   "pooled_rms_north_m": 12.842078617787369,
+   "rule_of_thumb_m": null
+  },
+  {
+   "N": 4,
+   "mode": "orbit_error",
+   "n_cases": 36,
+   "median_rms_h_m": 291.0316840443339,
+   "p90": 471.6705419113066,
+   "pooled_rms_h_m": 338.8440722248146,
+   "pooled_rms_east_m": 142.82032270811635,
+   "pooled_rms_north_m": 307.2745689175154,
+   "rule_of_thumb_m": 353.5533905932738
+  },
+  {
+   "N": 5,
+   "mode": "noise_only",
+   "n_cases": 22,
+   "median_rms_h_m": 18.997284738885142,
+   "p90": 28.74340935646513,
+   "pooled_rms_h_m": 22.114443043300213,
+   "pooled_rms_east_m": 17.87988901448594,
+   "pooled_rms_north_m": 13.01376809171864,
+   "rule_of_thumb_m": null
+  },
+  {
+   "N": 5,
+   "mode": "orbit_error",
+   "n_cases": 22,
+   "median_rms_h_m": 267.614799506575,
+   "p90": 350.87771957071755,
+   "pooled_rms_h_m": 269.18996958936566,
+   "pooled_rms_east_m": 62.34137401441274,
+   "pooled_rms_north_m": 261.87171060181106,
+   "rule_of_thumb_m": 316.22776601683796
+  }
+ ]
+}

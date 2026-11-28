@@ -1,0 +1,5 @@
+numpy>=1.24
+matplotlib>=3.7
+sgp4>=2.22
+skyfield>=1.46
+pytest>=7

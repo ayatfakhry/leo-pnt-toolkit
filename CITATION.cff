@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "LEO-PNT Toolkit: Doppler positioning from satellites of opportunity, simulated with public orbit data"
+version: 0.1.1
+authors:
+  - family-names: Fakhry
+    given-names: Ayat
+license: MIT
+repository-code: "https://github.com/ayatfakhry/leo-pnt-toolkit"

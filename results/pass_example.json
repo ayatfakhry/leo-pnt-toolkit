@@ -1,0 +1,18 @@
+{
+ "max_pointing_error_deg": {
+  "200": 0.014668644407463611,
+  "1000": 0.07334328893100926,
+  "3000": 0.22002969489632634
+ },
+ "name": "IRIDIUM 113",
+ "duration_s": 620.0,
+ "max_el": 88.76829521733762,
+ "doppler_hz_max": 35281.59919481779,
+ "max_az_rate": 13.143801186230709,
+ "max_el_rate": 0.5300886430858597,
+ "az_travel_deg": 177.97499158603267,
+ "exceeds_az": true,
+ "exceeds_el": false,
+ "keyhole": true,
+ "cable_ok": true
+}

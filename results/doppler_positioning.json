@@ -1,0 +1,488 @@
+{
+ "Cairo|iridium|none": {
+  "city": "Cairo",
+  "constellation": "iridium",
+  "orbit_error": "none",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 15.773766524967243,
+  "cep95": 43.13427412934288,
+  "pred_sigma_h_med": 22.137172734102876,
+  "rms_h": 23.563941984822424,
+  "mean_pred_rms": 25.744299940442627,
+  "sats_median": 4.0,
+  "cep50_ci95": [
+   13.956406778842835,
+   18.93698102807685
+  ]
+ },
+ "Cairo|iridium|fresh": {
+  "city": "Cairo",
+  "constellation": "iridium",
+  "orbit_error": "fresh",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 186.88009198980853,
+  "cep95": 570.8029548576059,
+  "pred_sigma_h_med": 22.136993415705206,
+  "rms_h": 273.42708418004884,
+  "mean_pred_rms": 25.74309273565425,
+  "sats_median": 4.0,
+  "cep50_ci95": [
+   142.16901299959144,
+   207.0052133927531
+  ]
+ },
+ "Cairo|iridium|aged": {
+  "city": "Cairo",
+  "constellation": "iridium",
+  "orbit_error": "aged",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 640.1748093563608,
+  "cep95": 1526.280117851269,
+  "pred_sigma_h_med": 22.13955693826842,
+  "rms_h": 834.930934539435,
+  "mean_pred_rms": 25.7459042003018,
+  "sats_median": 4.0,
+  "cep50_ci95": [
+   565.053664015813,
+   746.2753304170335
+  ]
+ },
+ "Cairo|orbcomm|none": {
+  "city": "Cairo",
+  "constellation": "orbcomm",
+  "orbit_error": "none",
+  "windows": 24,
+  "windows_with_any_pass": 19,
+  "n_solutions": 102,
+  "cep50": 20.928185223356365,
+  "cep95": 177.49786639281902,
+  "pred_sigma_h_med": 24.955822763959915,
+  "rms_h": 76.87779708875934,
+  "mean_pred_rms": 116.01698041312972,
+  "sats_median": 2.0,
+  "cep50_ci95": [
+   16.10981433462134,
+   26.05307364775109
+  ]
+ },
+ "Cairo|orbcomm|fresh": {
+  "city": "Cairo",
+  "constellation": "orbcomm",
+  "orbit_error": "fresh",
+  "windows": 24,
+  "windows_with_any_pass": 19,
+  "n_solutions": 102,
+  "cep50": 190.3307741997026,
+  "cep95": 384.5947825118742,
+  "pred_sigma_h_med": 24.956222403450283,
+  "rms_h": 227.53222325211928,
+  "mean_pred_rms": 116.01385807397284,
+  "sats_median": 2.0,
+  "cep50_ci95": [
+   157.53692515962493,
+   223.55375064971355
+  ]
+ },
+ "Cairo|orbcomm|aged": {
+  "city": "Cairo",
+  "constellation": "orbcomm",
+  "orbit_error": "aged",
+  "windows": 24,
+  "windows_with_any_pass": 19,
+  "n_solutions": 102,
+  "cep50": 713.6588952658302,
+  "cep95": 1411.383297728414,
+  "pred_sigma_h_med": 24.95663100973467,
+  "rms_h": 867.4010329323935,
+  "mean_pred_rms": 116.00854663318103,
+  "sats_median": 2.0,
+  "cep50_ci95": [
+   579.9288362595944,
+   791.5193422328839
+  ]
+ },
+ "Cairo|iridium+orbcomm|none": {
+  "city": "Cairo",
+  "constellation": "iridium+orbcomm",
+  "orbit_error": "none",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 12.14251781563127,
+  "cep95": 28.76006509943451,
+  "pred_sigma_h_med": 14.80646366243549,
+  "rms_h": 16.694783352866143,
+  "mean_pred_rms": 19.858516923512717,
+  "sats_median": 6.0,
+  "cep50_ci95": [
+   10.711774647184397,
+   14.247712668304752
+  ]
+ },
+ "Cairo|iridium+orbcomm|fresh": {
+  "city": "Cairo",
+  "constellation": "iridium+orbcomm",
+  "orbit_error": "fresh",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 156.449181777629,
+  "cep95": 408.9326609365182,
+  "pred_sigma_h_med": 14.806132837881133,
+  "rms_h": 226.59341069309352,
+  "mean_pred_rms": 19.86275010431291,
+  "sats_median": 6.0,
+  "cep50_ci95": [
+   137.33517351950468,
+   196.57315677714857
+  ]
+ },
+ "Cairo|iridium+orbcomm|aged": {
+  "city": "Cairo",
+  "constellation": "iridium+orbcomm",
+  "orbit_error": "aged",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 653.6150607611195,
+  "cep95": 1587.73036494806,
+  "pred_sigma_h_med": 14.806474621679062,
+  "rms_h": 893.8604443255282,
+  "mean_pred_rms": 19.856971892320818,
+  "sats_median": 6.0,
+  "cep50_ci95": [
+   573.8710495487097,
+   739.8731354417985
+  ]
+ },
+ "Riyadh|iridium|none": {
+  "city": "Riyadh",
+  "constellation": "iridium",
+  "orbit_error": "none",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 15.80445999935599,
+  "cep95": 53.17334496471405,
+  "pred_sigma_h_med": 24.11866953812625,
+  "rms_h": 25.173183900814568,
+  "mean_pred_rms": 30.360606898044907,
+  "sats_median": 4.0,
+  "cep50_ci95": [
+   12.647343144481217,
+   19.11233514811528
+  ]
+ },
+ "Riyadh|iridium|fresh": {
+  "city": "Riyadh",
+  "constellation": "iridium",
+  "orbit_error": "fresh",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 176.62599959360347,
+  "cep95": 553.2132605241106,
+  "pred_sigma_h_med": 24.119090830081355,
+  "rms_h": 284.93665574770256,
+  "mean_pred_rms": 30.35252284771971,
+  "sats_median": 4.0,
+  "cep50_ci95": [
+   148.96755856690126,
+   227.00567701474617
+  ]
+ },
+ "Riyadh|iridium|aged": {
+  "city": "Riyadh",
+  "constellation": "iridium",
+  "orbit_error": "aged",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 590.1013402676846,
+  "cep95": 2107.092760302234,
+  "pred_sigma_h_med": 24.119916377295887,
+  "rms_h": 1097.8823877226712,
+  "mean_pred_rms": 30.368537453154573,
+  "sats_median": 4.0,
+  "cep50_ci95": [
+   499.20397383763714,
+   769.7694205046054
+  ]
+ },
+ "Riyadh|orbcomm|none": {
+  "city": "Riyadh",
+  "constellation": "orbcomm",
+  "orbit_error": "none",
+  "windows": 24,
+  "windows_with_any_pass": 18,
+  "n_solutions": 90,
+  "cep50": 27.70316912832594,
+  "cep95": 109.71083914626989,
+  "pred_sigma_h_med": 41.33568348172123,
+  "rms_h": 85.82197942215979,
+  "mean_pred_rms": 80.65556132340251,
+  "sats_median": 1.0,
+  "cep50_ci95": [
+   17.97192418604697,
+   36.744863526654555
+  ]
+ },
+ "Riyadh|orbcomm|fresh": {
+  "city": "Riyadh",
+  "constellation": "orbcomm",
+  "orbit_error": "fresh",
+  "windows": 24,
+  "windows_with_any_pass": 18,
+  "n_solutions": 90,
+  "cep50": 166.58145803464387,
+  "cep95": 365.94660751279025,
+  "pred_sigma_h_med": 41.33612390078381,
+  "rms_h": 236.1768487436043,
+  "mean_pred_rms": 80.65550083402734,
+  "sats_median": 1.0,
+  "cep50_ci95": [
+   145.66345074830892,
+   197.67146864499566
+  ]
+ },
+ "Riyadh|orbcomm|aged": {
+  "city": "Riyadh",
+  "constellation": "orbcomm",
+  "orbit_error": "aged",
+  "windows": 24,
+  "windows_with_any_pass": 18,
+  "n_solutions": 90,
+  "cep50": 740.9851905896915,
+  "cep95": 1770.3093780090878,
+  "pred_sigma_h_med": 41.33627489466057,
+  "rms_h": 983.2839824033894,
+  "mean_pred_rms": 80.65212310891654,
+  "sats_median": 1.0,
+  "cep50_ci95": [
+   573.4038488656903,
+   895.6396268178156
+  ]
+ },
+ "Riyadh|iridium+orbcomm|none": {
+  "city": "Riyadh",
+  "constellation": "iridium+orbcomm",
+  "orbit_error": "none",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 13.611224234051239,
+  "cep95": 32.70313478329006,
+  "pred_sigma_h_med": 17.909416367137553,
+  "rms_h": 18.533655437658606,
+  "mean_pred_rms": 20.74468246670382,
+  "sats_median": 4.5,
+  "cep50_ci95": [
+   12.006685805501302,
+   15.781719337672351
+  ]
+ },
+ "Riyadh|iridium+orbcomm|fresh": {
+  "city": "Riyadh",
+  "constellation": "iridium+orbcomm",
+  "orbit_error": "fresh",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 168.52231494390503,
+  "cep95": 469.89113828662073,
+  "pred_sigma_h_med": 17.911494995407025,
+  "rms_h": 241.6235970723514,
+  "mean_pred_rms": 20.745302925319095,
+  "sats_median": 4.5,
+  "cep50_ci95": [
+   136.0213797556956,
+   202.6569970519627
+  ]
+ },
+ "Riyadh|iridium+orbcomm|aged": {
+  "city": "Riyadh",
+  "constellation": "iridium+orbcomm",
+  "orbit_error": "aged",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 596.8632920551689,
+  "cep95": 1478.9581995495566,
+  "pred_sigma_h_med": 17.91424942594496,
+  "rms_h": 841.521218462823,
+  "mean_pred_rms": 20.743490210294613,
+  "sats_median": 4.5,
+  "cep50_ci95": [
+   530.4266325434072,
+   779.774054816369
+  ]
+ },
+ "Dubai|iridium|none": {
+  "city": "Dubai",
+  "constellation": "iridium",
+  "orbit_error": "none",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 16.402550531591167,
+  "cep95": 53.18097266918609,
+  "pred_sigma_h_med": 25.943706058192582,
+  "rms_h": 36.21528059539184,
+  "mean_pred_rms": 40.88199351579643,
+  "sats_median": 4.0,
+  "cep50_ci95": [
+   13.09852713498943,
+   19.613308361990587
+  ]
+ },
+ "Dubai|iridium|fresh": {
+  "city": "Dubai",
+  "constellation": "iridium",
+  "orbit_error": "fresh",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 180.6584728714429,
+  "cep95": 611.1043698587787,
+  "pred_sigma_h_med": 25.944267575845114,
+  "rms_h": 352.7787760001812,
+  "mean_pred_rms": 40.876639918859155,
+  "sats_median": 4.0,
+  "cep50_ci95": [
+   144.0307547688713,
+   228.72967646464355
+  ]
+ },
+ "Dubai|iridium|aged": {
+  "city": "Dubai",
+  "constellation": "iridium",
+  "orbit_error": "aged",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 592.2962611507268,
+  "cep95": 1758.5153439446863,
+  "pred_sigma_h_med": 25.943967854283674,
+  "rms_h": 1601.7060965226551,
+  "mean_pred_rms": 40.8029767799005,
+  "sats_median": 4.0,
+  "cep50_ci95": [
+   473.8848725943975,
+   710.4827419025678
+  ]
+ },
+ "Dubai|orbcomm|none": {
+  "city": "Dubai",
+  "constellation": "orbcomm",
+  "orbit_error": "none",
+  "windows": 24,
+  "windows_with_any_pass": 16,
+  "n_solutions": 90,
+  "cep50": 60.36035193599058,
+  "cep95": 556.8768560380108,
+  "pred_sigma_h_med": 80.22871653621668,
+  "rms_h": 255.7682873181541,
+  "mean_pred_rms": 213.5104203831626,
+  "sats_median": 1.0,
+  "cep50_ci95": [
+   24.649105963971767,
+   120.03578800727364
+  ]
+ },
+ "Dubai|orbcomm|fresh": {
+  "city": "Dubai",
+  "constellation": "orbcomm",
+  "orbit_error": "fresh",
+  "windows": 24,
+  "windows_with_any_pass": 16,
+  "n_solutions": 90,
+  "cep50": 213.25076508721355,
+  "cep95": 625.8443578977251,
+  "pred_sigma_h_med": 80.22657402796693,
+  "rms_h": 309.1296252835679,
+  "mean_pred_rms": 213.51128446757554,
+  "sats_median": 1.0,
+  "cep50_ci95": [
+   187.68506384433047,
+   245.7645295597908
+  ]
+ },
+ "Dubai|orbcomm|aged": {
+  "city": "Dubai",
+  "constellation": "orbcomm",
+  "orbit_error": "aged",
+  "windows": 24,
+  "windows_with_any_pass": 16,
+  "n_solutions": 90,
+  "cep50": 759.8758945850827,
+  "cep95": 1871.5635755600713,
+  "pred_sigma_h_med": 80.22736999539788,
+  "rms_h": 1080.3418648115653,
+  "mean_pred_rms": 213.51545152278584,
+  "sats_median": 1.0,
+  "cep50_ci95": [
+   549.5290895038603,
+   1012.7158527151729
+  ]
+ },
+ "Dubai|iridium+orbcomm|none": {
+  "city": "Dubai",
+  "constellation": "iridium+orbcomm",
+  "orbit_error": "none",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 17.103127864259342,
+  "cep95": 40.05295091459697,
+  "pred_sigma_h_med": 21.302965080948134,
+  "rms_h": 22.870273850786113,
+  "mean_pred_rms": 23.915171067950396,
+  "sats_median": 4.5,
+  "cep50_ci95": [
+   13.6385883706693,
+   19.2814180200054
+  ]
+ },
+ "Dubai|iridium+orbcomm|fresh": {
+  "city": "Dubai",
+  "constellation": "iridium+orbcomm",
+  "orbit_error": "fresh",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 165.58218636980473,
+  "cep95": 417.6132878837834,
+  "pred_sigma_h_med": 21.304314043154765,
+  "rms_h": 239.98875754723082,
+  "mean_pred_rms": 23.91473368602354,
+  "sats_median": 4.5,
+  "cep50_ci95": [
+   137.3699582078542,
+   195.9491452257239
+  ]
+ },
+ "Dubai|iridium+orbcomm|aged": {
+  "city": "Dubai",
+  "constellation": "iridium+orbcomm",
+  "orbit_error": "aged",
+  "windows": 24,
+  "windows_with_any_pass": 24,
+  "n_solutions": 144,
+  "cep50": 579.0890085170097,
+  "cep95": 1686.655716340226,
+  "pred_sigma_h_med": 21.302247380940017,
+  "rms_h": 896.6280096777897,
+  "mean_pred_rms": 23.91044335827166,
+  "sats_median": 4.5,
+  "cep50_ci95": [
+   460.7532948791908,
+   780.8377117794852
+  ]
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "stages": {
+  "1": {
+   "files": [
+    "orbit_error.json"
+   ],
+   "seed": [
+    20261128,
+    1
+   ],
+   "quick": false,
+   "version": "0.1.1",
+   "command": "python scripts/run_experiments.py --stages=1",
+   "run_utc": "2026-11-28T04:45:38Z",
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "orbit_error_bins_days": {
+    "fresh": [
+     0,
+     0.5
+    ],
+    "aged": [
+     1,
+     2
+    ]
+   },
+   "along_track_cap_m": 3000.0,
+   "sigma_rtn_m": {
+    "fresh": {
+     "iridium": [
+      62.08366204548373,
+      372.0140212840176,
+      101.3532520888522
+     ],
+     "orbcomm": [
+      26.229377576531604,
+      198.98818167358695,
+      143.73367635066165
+     ]
+    },
+    "aged": {
+     "iridium": [
+      75.59656397224435,
+      1244.7352243287642,
+      81.37914713336073
+     ],
+     "orbcomm": [
+      29.085234555851613,
+      1072.7326610105613,
+      157.9654596247526
+     ]
+    }
+   }
+  },
+  "2": {
+   "files": [
+    "doppler_positioning.json"
+   ],
+   "seed": [
+    20261128,
+    2
+   ],
+   "quick": false,
+   "version": "0.1.1",
+   "command": "python scripts/run_experiments.py ",
+   "run_utc": "2026-11-28T04:40:16Z",
+   "python": "3.13.18",
+   "numpy": "2.5.3"
+  },
+  "3": {
+   "files": [
+    "orbit_error_sensitivity.json"
+   ],
+   "seed": [
+    20261128,
+    3
+   ],
+   "quick": false,
+   "version": "0.1.1",
+   "command": "python scripts/run_experiments.py ",
+   "run_utc": "2026-11-28T04:40:55Z",
+   "python": "3.13.18",
+   "numpy": "2.5.3"
+  },
+  "4": {
+   "files": [
+    "ionosphere_effect.json"
+   ],
+   "seed": [
+    20261128,
+    4
+   ],
+   "quick": false,
+   "version": "0.1.1",
+   "command": "python scripts/run_experiments.py ",
+   "run_utc": "2026-11-28T04:41:17Z",
+   "python": "3.13.18",
+   "numpy": "2.5.3"
+  },
+  "5": {
+   "files": [
+    "geometry.json",
+    "geometry_timeseries_cairo.json"
+   ],
+   "seed": [
+    20261128,
+    5
+   ],
+   "quick": false,
+   "version": "0.1.1",
+   "command": "python scripts/run_experiments.py ",
+   "run_utc": "2026-11-28T04:41:20Z",
+   "python": "3.13.18",
+   "numpy": "2.5.3"
+  },
+  "6": {
+   "files": [
+    "hybrid_formal.json"
+   ],
+   "seed": [
+    20261128,
+    6
+   ],
+   "quick": false,
+   "version": "0.1.1",
+   "command": "python scripts/run_experiments.py ",
+   "run_utc": "2026-11-28T04:41:23Z",
+   "python": "3.13.18",
+   "numpy": "2.5.3"
+  },
+  "7": {
+   "files": [
+    "hybrid_montecarlo.json"
+   ],
+   "seed": [
+    20261128,
+    7
+   ],
+   "quick": false,
+   "version": "0.1.1",
+   "command": "python scripts/run_experiments.py ",
+   "run_utc": "2026-11-28T04:41:50Z",
+   "python": "3.13.18",
+   "numpy": "2.5.3"
+  }
+ },
+ "snapshot": [
+  "fetched_utc=2026-11-28T03:27:47.557082Z",
+  "source=https://celestrak.org"
+ ]
+}
